@@ -1,82 +1,72 @@
 <!DOCTYPE html>
-<!-- CV généré avec CV Creator — EST Oujda (HTML5, CSS3, JS Vanilla) -->
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CV — Aya Azehaf</title>
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV - Aya Azehaf</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#e9eef3;display:flex;justify-content:center;padding:20px}
+.cv{display:flex;width:900px;max-width:100%;background:white;box-shadow:0 4px 20px rgba(0,0,0,0.15);overflow:hidden}
+.left{width:32%;background:#1e365d;color:white;padding:30px 22px}
+.avatar{width:90px;height:90px;background:white;color:#1e365d;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:bold;margin:0 auto 12px}
+.left h1{text-align:center;font-size:22px;line-height:1.2}
+.left .titre{text-align:center;font-size:12px;color:#cbd5e1;margin:10px 0 25px;line-height:1.4}
+.left h3{font-size:13px;letter-spacing:1px;border-bottom:1px solid rgba(255,255,255,0.3);padding-bottom:6px;margin:22px 0 12px}
+.left p{font-size:12px;line-height:1.6;color:#e2e8f0;margin-bottom:6px;word-break:break-word}
+.left a{color:white;text-decoration:none}
+.skill{margin-bottom:12px}
+.skill span{font-size:12px;display:flex;justify-content:space-between}
+.bar{background:rgba(255,255,255,0.25);height:7px;border-radius:10px;margin-top:4px;overflow:hidden}
+.fill{background:white;height:100%;border-radius:10px}
+.right{width:68%;padding:32px 30px}
+.right h2{color:#1e365d;font-size:17px;border-bottom:2px solid #1e365d;padding-bottom:6px;margin:20px 0 12px}
+.right h2:first-child{margin-top:0}
+.right p,.right li{font-size:13px;line-height:1.6;color:#334155}
+.form{margin-bottom:16px}
+.form b{font-size:13px;color:#0f172a}
+.form small{color:#64748b}
+.form p{margin-top:3px}
+.lang{margin-top:6px}
+@media(max-width:700px){.cv{flex-direction:column}.left,.right{width:100%}}
+</style>
 </head>
 <body>
-  <div class="toolbar no-print"><span>CV interactif · Slate</span><button type="button" id="print-cv-btn" class="btn-print">Imprimer / Exporter PDF</button></div>
-  <div class="cv-page two-col">
-    <aside class="sidebar">
-      <div>
-        <div class="avatar-box"><div class="avatar-initials">AA</div></div>
-        <h1 style="margin-top:10px;">Aya Azehaf</h1>
-        <p class="role">Étudiant 1ère année DUT — Ingénierie Logicielle &amp; Cybersécurité</p>
-      </div>
-      <section><h2>Contact</h2><ul class="contact">
-        <li><span class="lbl">Email</span><div class="email-row"><a id="cv-email" href="mailto:aya.azehaf26.estn@ump.ac.ma">aya.azehaf26.estn@ump.ac.ma</a> <button type="button" id="copy-email-btn" class="copy-btn">Copier</button></div></li>
-        <li><span class="lbl">Téléphone</span><span class="tabular">+212 781113106</span></li>
-        <li><span class="lbl">Ville</span><span>Nador,Maroc</span></li>
-        <li><span class="lbl">LinkedIn</span><a href="https://linkedin.com/in/yassine-el-amrani" target="_blank" rel="noopener">linkedin.com/in/yassine-el-amrani</a></li>
-        <li><span class="lbl">GitHub</span><a href="https://github.com/Aya_Azehaf" target="_blank" rel="noopener">github.com/Aya_Azehaf</a></li>
-      </ul></section>
-      <section><h2>Compétences</h2>
-        <div class="skill-group">
-          <h3>Web</h3>
-          <div class="skill-row"><div class="skill-meta"><span>HTML</span><span class="tabular">80%</span></div><div class="track"><div class="fill" data-level="80"></div></div></div>
-          <div class="skill-row"><div class="skill-meta"><span>CSS</span><span class="tabular">75%</span></div><div class="track"><div class="fill" data-level="75"></div></div></div>
-          <div class="skill-row"><div class="skill-meta"><span>JavaScript</span><span class="tabular">65%</span></div><div class="track"><div class="fill" data-level="65"></div></div></div>
-        </div>
-        <div class="skill-group">
-          <h3>Réseaux</h3>
-          <div class="skill-row"><div class="skill-meta"><span>Réseaux informatiques</span><span class="tabular">70%</span></div><div class="track"><div class="fill" data-level="70"></div></div></div>
-        </div>
-        <div class="skill-group">
-          <h3>Fondamentaux</h3>
-          <div class="skill-row"><div class="skill-meta"><span>Algorithmique</span><span class="tabular">75%</span></div><div class="track"><div class="fill" data-level="75"></div></div></div>
-        </div>
-        <div class="skill-group">
-          <h3>Langage de programmation</h3>
-          <div class="skill-row"><div class="skill-meta"><span>Java</span><span class="tabular">65%</span></div><div class="track"><div class="fill" data-level="65"></div></div></div>
-        </div>
-        <div class="skill-group">
-          <h3>Données</h3>
-          <div class="skill-row"><div class="skill-meta"><span>Bases de données</span><span class="tabular">80%</span></div><div class="track"><div class="fill" data-level="80"></div></div></div>
-        </div>
-      </section>
-      <section><h2>Langues</h2>
-        <div class="skill-row"><div class="skill-meta"><span>Arabe</span><span>Langue maternelle</span></div><div class="track track-sm"><div class="fill" data-level="100"></div></div></div>
-        <div class="skill-row"><div class="skill-meta"><span>Français</span><span>Élémentaire (A2)</span></div><div class="track track-sm"><div class="fill" data-level="35"></div></div></div>
-        <div class="skill-row"><div class="skill-meta"><span>Anglais</span><span>Intermédiaire (B1)</span></div><div class="track track-sm"><div class="fill" data-level="55"></div></div></div>
-        <div class="skill-row"><div class="skill-meta"><span>berber</span><span>Langue maternelle</span></div><div class="track track-sm"><div class="fill" data-level="100"></div></div></div>
-      </section>
-      <section><h2>Centres d’intérêt</h2><p style="font-size:12px;">Échecs · Basketball · Taekwando</p></section>
-    </aside>
-    <main class="main">
-      <section><div class="sec-head"><h2 class="sec-title">À propos</h2></div><p class="bio">I&#39;m interested in cybersecurity, coding many different things and exploring new things</p></section>
-      <section><div class="sec-head"><h2 class="sec-title">Formation</h2></div>
-        <article class="entry">
-          <div class="entry-head"><h3>DUT — Ingénierie Logicielle &amp; Cybersécurité (1ère année)</h3><span class="period tabular">2025 – 2027</span></div>
-          <p class="sub">École Supérieure de Technologie d&#39;Oujda (EST Oujda — UMP)</p>
-          <p class="desc">Modules clés : Algorithmique, Programmation Java, Développement Web (HTML/CSS/JS), Réseaux informatiques, Bases de données et initiation à la cybersécurité.</p>
-        </article>
-        <article class="entry">
-          <div class="entry-head"><h3>Baccalauréat libre Sciences de la vie et la terre</h3><span class="period tabular">2025-2026</span></div>
-          <p class="sub">Lycée anwal</p>
-          <p class="desc">Mention Tres bien</p>
-        </article>
-        <article class="entry">
-          <div class="entry-head"><h3>Baccalauréat Sciences Physiques</h3><span class="period tabular">2024-2025</span></div>
-          <p class="sub">Lycée Zone industrielle</p>
-          <p class="desc">Mention assez bien</p>
-        </article>
-      </section>
-    </main>
-  </div>
-  <div id="toast" class="toast no-print" hidden></div>
-  <script src="script.js" defer></script>
+<div class="cv">
+<div class="left">
+<div class="avatar">AA</div>
+<h1>Aya Azehaf</h1>
+<p class="titre">DUT – Ingénierie Logicielle & Cybersécurité<br>Étudiante en DUT – Ingénierie Logicielle et Cybersécurité</p>
+<h3>CONTACT</h3>
+<p>Nador, Maroc</p>
+<p>aya.azehaf.66@gmail.com</p>
+<p>+212 701115506</p>
+<p>LinkedIn<br>linkedin.com/in/aya-azehaf</p>
+<p>GitHub<br>github.com/aya-Azehaf</p>
+<h3>COMPÉTENCES</h3>
+<div class="skill"><span>HTML <b>80%</b></span><div class="bar"><div class="fill" style="width:80%"></div></div></div>
+<div class="skill"><span>CSS <b>75%</b></span><div class="bar"><div class="fill" style="width:75%"></div></div></div>
+<div class="skill"><span>JavaScript <b>65%</b></span><div class="bar"><div class="fill" style="width:65%"></div></div></div>
+<div class="skill"><span>Réseaux <b>70%</b></span><div class="bar"><div class="fill" style="width:70%"></div></div></div>
+<div class="skill"><span>Réseaux Informatiques <b>70%</b></span><div class="bar"><div class="fill" style="width:70%"></div></div></div>
+<h3>LANGUES</h3>
+<p>Français - Courant<br>Anglais - Intermédiaire<br>Arabe - Langue maternelle</p>
+</div>
+<div class="right">
+<h2>À propos</h2>
+<p>Je suis passionnée par la cybersécurité, coding many different things and exploring new technologies. Je cherche à développer mes compétences en développement web, réseaux et sécurité informatique.</p>
+<h2>Formation</h2>
+<div class="form"><b>DUT – Ingénierie Logicielle & Cybersécurité (1ère année)</b><br><small>2025 - 2027 | École Supérieure de Technologie d'Oujda (EST Oujda – UMP)</small><p>Spécialité : Développement Web, Réseaux, Bases de données, Sécurité et cybersécurité.</p></div>
+<div class="form"><b>Baccalauréat Sciences de la vie et de la terre</b><br><small>2024 - 2025 | Lycée Al Khawarizmi</small><p>Mention assez bien.</p></div>
+<div class="form"><b>Baccalauréat Sciences Physiques</b><br><small>2023 - 2024 | Lycée Ziri Ben Attia</small><p>Mention assez bien.</p></div>
+<h2>Projets</h2>
+<ul style="margin-left:18px">
+<li><b>Jeu Pierre-Papier-Ciseaux</b> - HTML, CSS, JavaScript</li>
+<li><b>CV en ligne</b> - HTML, CSS, GitHub Pages</li>
+</ul>
+<h2>Centres d'intérêt</h2>
+<p>Cybersécurité, Développement Web, Nouvelles technologies, Lecture</p>
+</div>
+</div>
 </body>
 </html>
